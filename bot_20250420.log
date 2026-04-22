@@ -1,0 +1,10 @@
+[2025-04-20 11:03:22] INFO - Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=N/A
+[2025-04-20 11:03:22] DEBUG - POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1745140802341}
+[2025-04-20 11:03:23] DEBUG - Response [200]: {"orderId":4812903,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_xK9mTz1abc","price":"0","avgPrice":"83412.50","origQty":"0.01","executedQty":"0.01","cumQuote":"834.125","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1745140803201}
+[2025-04-20 11:03:23] INFO - Order placed | orderId=4812903 status=FILLED executedQty=0.01
+[2025-04-20 11:03:23] INFO - CLI session complete — order 4812903 placed.
+[2025-04-20 11:14:07] INFO - Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=85000.0
+[2025-04-20 11:14:07] DEBUG - POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1745141647882}
+[2025-04-20 11:14:08] DEBUG - Response [200]: {"orderId":4812977,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_pQ3nRt2xyz","price":"85000","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1745141648001}
+[2025-04-20 11:14:08] INFO - Order placed | orderId=4812977 status=NEW executedQty=0
+[2025-04-20 11:14:08] INFO - CLI session complete — order 4812977 placed.

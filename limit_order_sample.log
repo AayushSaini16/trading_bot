@@ -1,0 +1,7 @@
+2025-07-15 10:25:44 | DEBUG    | trading_bot | Logging initialised. Log file: logs/trading_bot_20250715.log
+2025-07-15 10:25:44 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-15 10:25:44 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '70000', 'timeInForce': 'GTC', 'timestamp': 1752567944812, 'recvWindow': 5000, 'signature': 'b7e...c42'}
+2025-07-15 10:25:44 | INFO     | trading_bot.client | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=70000 stopPrice=None
+2025-07-15 10:25:45 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order  status=200  body={"orderId":4751824056,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_KlMnOpQrSt","price":"70000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1752567945001}
+2025-07-15 10:25:45 | INFO     | trading_bot.client | Order accepted | orderId=4751824056 status=NEW executedQty=0 avgPrice=0
+2025-07-15 10:25:45 | DEBUG    | trading_bot.client | BinanceClient session closed.
